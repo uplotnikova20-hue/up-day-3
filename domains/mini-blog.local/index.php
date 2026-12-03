@@ -227,7 +227,7 @@ if (isset($_GET["like"])) {
     header("Location: $redirectUrl"); exit;
 }
 
-// удаление поста — ТОЛЬКО администратор
+
 if (isset($_GET["delete"]) && $user->canDelete()) {
     $blog->removePost((int)$_GET["delete"]);
     $blog->save();
