@@ -1,0 +1,23 @@
+[
+    {
+        "title": "fgfgfg",
+        "year": 1401,
+        "isBorrowed": false,
+        "type": "magazine",
+        "number": 1
+    },
+    {
+        "title": "кредо",
+        "year": 2025,
+        "isBorrowed": false,
+        "type": "dvd",
+        "duration": 5
+    },
+    {
+        "title": "чужак",
+        "year": 2018,
+        "isBorrowed": true,
+        "type": "book",
+        "author": "стивен кинг"
+    }
+]
